@@ -73,7 +73,8 @@ header > div > p {
 
 .user {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
   max-width: 730px;
   width: 100%;
   height: 419px;
@@ -117,8 +118,153 @@ input {
 
 .profile {
   display: flex;
-  border: 1px solid black;
+  gap: 37px;
   max-width: 635px;
   width: 100%;
+  height: 80px;
+  margin-top: 48px;
+}
+
+.join {
+  font-family: "Space Mono";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: right;
+  color: rgba(105, 124, 154, 1);
+}
+
+.profile > div {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 75px;
+}
+
+.bio {
+  width: 480px;
+  min-height: 30px;
+  font-family: "Space Mono";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  color: rgba(75, 106, 155, 1);
+  margin-left: 155px;
+}
+
+.picture {
+  width: 117px;
   height: 117px;
+}
+
+.mail {
+  font-family: "Space Mono";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: rgba(0, 121, 255, 1);
+}
+
+.profile > div > div > h1 {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: rgba(43, 52, 66, 1);
+}
+
+.statistic {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 480px;
+  width: 100%;
+  height: 185px;
+  margin-top: 32px;
+  margin-left: 202px;
+  margin-right: 48px;
+}
+
+.sub_statistic {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 480px;
+  height: 85px;
+  border-radius: 10px;
+  background-color: rgba(246, 248, 255, 1);
+}
+
+.sub_statistic > div {
+  display: flex;
+  justify-content: space-around;
+  border: 1px solid blue;
+  display: flex;
+  flex-direction: column;
+  height: 80%;
+}
+
+.sub_statistic > div > h5 {
+  font-family: "Space Mono";
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: rgba(75, 106, 155, 1);
+}
+
+.sub_statistic > div > p {
+  font-family: "Space Mono";
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  color: rgba(43, 52, 66, 1);
+}
+
+.first_footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.first_footer > div > p {
+  font-family: "Space Mono";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: rgba(75, 106, 155, 1);
+}
+
+.first_footer > div {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+/* aqq */
+
+.second_footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.second_footer > div > p {
+  font-family: "Space Mono";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: rgba(75, 106, 155, 1);
+}
+
+.second_footer > div {
+  gap: 10px;
+  display: flex;
+  width: 100%;
 }
