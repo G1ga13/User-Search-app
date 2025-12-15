@@ -32,7 +32,12 @@ header > div {
   height: 20px;
 }
 
-header > div > p {
+header > div > button {
+  display: flex;
+  gap: 15px;
+  border: none;
+  background-color: rgba(246, 248, 255, 1);
+  align-items: center;
   font-family: "Space Mono";
   font-weight: 700;
   font-size: 13px;
@@ -112,7 +117,7 @@ input {
   letter-spacing: 0px;
 }
 
-.pull:hover {
+button:hover {
   cursor: pointer;
 }
 
@@ -202,7 +207,6 @@ input {
 .sub_statistic > div {
   display: flex;
   justify-content: space-around;
-  border: 1px solid blue;
   display: flex;
   flex-direction: column;
   height: 80%;
@@ -267,4 +271,81 @@ input {
   gap: 10px;
   display: flex;
   width: 100%;
+}
+
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!    DARK      MODE !!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+body.dark {
+  background-color: rgba(20, 29, 47, 1);
+}
+
+body.dark .mode {
+  background-color: rgba(20, 29, 47, 1);
+  color: rgba(255, 255, 255, 1);
+}
+
+body.dark .startText {
+  color: white;
+}
+
+body.dark .search {
+  background-color: rgba(30, 42, 71, 1);
+}
+
+body.dark input {
+  background-color: rgba(30, 42, 71, 1);
+}
+
+body.dark ::placeholder {
+  color: white;
+}
+
+body.dark .user {
+  background-color: rgba(30, 42, 71, 1);
+}
+
+body.dark .profile > div > div > h1 {
+  color: white;
+}
+
+body.dark .join {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark .bio {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+body.dark .sub_statistic {
+  background-color: rgba(20, 29, 47, 1);
+}
+
+body.dark .sub_statistic > div > h5 {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+body.dark .sub_statistic > div > p {
+  color: white;
+}
+
+body.dark .first_footer > div > img {
+  filter: brightness(0) saturate(100%) invert(87%) sepia(0%) saturate(7497%)
+    hue-rotate(174deg) brightness(128%) contrast(106%);
+}
+
+body.dark .second_footer > div > img {
+  filter: brightness(0) saturate(100%) invert(87%) sepia(0%) saturate(7497%)
+    hue-rotate(174deg) brightness(128%) contrast(106%);
+}
+
+body.dark .first_footer > div > p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+body.dark .second_footer > div > p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+body.dark .not_found {
+  color: red;
 }
