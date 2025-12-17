@@ -251,8 +251,6 @@ button:hover {
   gap: 10px;
 }
 
-/* aqq */
-
 .second_footer {
   display: flex;
   justify-content: space-between;
@@ -271,6 +269,10 @@ button:hover {
   gap: 10px;
   display: flex;
   width: 100%;
+}
+
+.sun {
+  display: none;
 }
 
 /* !!!!!!!!!!!!!!!!!!!!!!!!!!!    DARK      MODE !!!!!!!!!!!!!!!!!!!!!!!!!!! */
@@ -348,4 +350,12 @@ body.dark .second_footer > div > p {
 
 body.dark .not_found {
   color: red;
+}
+
+body.dark .moon {
+  display: none;
+}
+
+body.dark .sun {
+  display: block;
 }
