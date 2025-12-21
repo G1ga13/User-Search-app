@@ -1,10 +1,11 @@
 let btn = document.getElementById("darkBtn");
+let modeText = document.getElementById("switchMode");
 
 if (localStorage.getItem("color") === "dark") {
   document.body.classList.add("dark");
-  btn.textContent = "LIGHT";
+  modeText.textContent = "LIGHT";
 } else {
-  btn.textContent = "DARK";
+  modeText.textContent = "DARK";
 }
 
 btn.addEventListener("click", function () {
@@ -12,9 +13,11 @@ btn.addEventListener("click", function () {
 
   if (document.body.classList.contains("dark")) {
     localStorage.setItem("color", "dark");
-    btn.textContent = "LIGHT";
+    modeText.textContent = "LIGHT";
   } else {
     localStorage.setItem("color", "light");
-    btn.textContent = "DARK";
+    modeText.textContent = "DARK";
   }
 });
+
+// BREAAAAAAAAAAAAAAAAK
